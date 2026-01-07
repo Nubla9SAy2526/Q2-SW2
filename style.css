@@ -1,0 +1,30 @@
+body {
+background-image: url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/158c4532-1ab3-4ce5-8ed4-f59ce7e847d2/O.B.+Montessori+Center+Greenhills+Campus");
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid rgb(209, 209, 209);  
+    padding: 10px 20px; 
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 600px;
+    border-radius: 2%;
+    }
+
+.box2 {
+    background-color: white;
+    border: 1px solid rgb(209, 209, 209);  
+    padding: 10px 20px; 
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 600px;
+    border-radius: 2%;
+    }
+
+.table{
+    width: 86%;
+}
